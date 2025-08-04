@@ -1,5 +1,0 @@
-TODO:
-
-1. Create NPM project
-2. Create Index, CSS, Js files
-3. Install dependencies. express,nodemon(dev dep.)
